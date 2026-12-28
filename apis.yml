@@ -1,0 +1,29 @@
+aid: chariot-in
+name: Chariot
+description: 'Chariot is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/chariot-in/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://chariot.in/
+- type: Documentation
+  url: https://docs.chariot.in/
+x-submission-notes: 'OWNER SUBMISSION (email). Text to speech in 15+ languages, realtime speech recognition
+  for 10 Indian languages, voice cloning. MCP https://api.chariot.in/v1/mcp. Owner wants the Speech and
+  Voice AI market: tag Text To Speech, Speech Recognition, Voice AI. Not chariot-claims.'
+x-submission-probe: 'probed 2026-12-28: site 200, invented path 404; docs 200, MCP 401 (auth)'
